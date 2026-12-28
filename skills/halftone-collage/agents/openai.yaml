@@ -1,0 +1,4 @@
+interface:
+  display_name: "Halftone Collage"
+  short_description: "Turn an idea into a spot-ink editorial photomontage"
+  default_prompt: "Use $halftone-collage to turn my idea into a bold editorial cover with cutout photography and spot inks."

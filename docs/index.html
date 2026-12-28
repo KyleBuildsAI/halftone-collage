@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>Halftone Collage | 20 prints and their prompts</title>
+  <meta name="description" content="A gallery of 20 editorial illustrations made with one Codex skill. Inspect the original images, copy the prompts, or write your own scene.">
+  <link rel="canonical" href="https://kylebuildsai.github.io/halftone-collage/">
+  <meta property="og:title" content="Halftone Collage">
+  <meta property="og:description" content="One Codex skill, 20 editorial prints. Open any illustration to see its exact prompt.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kylebuildsai.github.io/halftone-collage/">
+  <meta property="og:image" content="https://kylebuildsai.github.io/halftone-collage/prints/headwind.png">
+  <meta property="og:image:alt" content="Air flows over a cyclist's bright red helmet.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols" width="0" height="0">
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h13v13H8zM3 16V3h13"/></symbol>
+    <symbol id="i-large" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></symbol>
+    <symbol id="i-small" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h5v5H2zm7.5 0h5v5h-5zM17 2h5v5h-5zM2 9.5h5v5H2zm7.5 0h5v5h-5zm7.5 0h5v5h-5zM2 17h5v5H2zm7.5 0h5v5h-5zm7.5 0h5v5h-5z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7M3 14v7h7"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6M7 10l-3 3a5 5 0 0 0 7 7l3-3m-4-10 3-3a5 5 0 0 1 7 7l-3 3"/></symbol>
+  </svg>
+
+  <a class="skip" href="#gallery">Skip to the prints</a>
+  <header class="masthead page">
+    <div class="identity"><img alt="" width="86" height="60" src="mark.svg"><h1>Halftone <em>Collage</em></h1></div>
+    <nav aria-label="Project">
+      <a class="repo" href="https://github.com/KyleBuildsAI/halftone-collage">GitHub <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></a>
+      <a class="primary install" href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.0.0/halftone-collage.zip">Get the skill <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg></a>
+    </nav>
+    <p class="intro">20 editorial prints made with one Codex skill. <span>Open a print to see its prompt.</span></p>
+  </header>
+
+  <main class="page" id="gallery">
+    <div class="toolbar interactive">
+      <div role="group" aria-label="Filter prints by subject" class="filters">
+        <button data-theme="All" aria-pressed="true">All <sup>20</sup></button>
+        <button data-theme="Motion" aria-pressed="false">Motion</button>
+        <button data-theme="Sound" aria-pressed="false">Sound</button>
+        <button data-theme="Fieldwork" aria-pressed="false">Fieldwork</button>
+        <button data-theme="Cities" aria-pressed="false">Cities</button>
+        <button data-theme="Everyday" aria-pressed="false">Everyday</button>
+      </div>
+      <div role="group" aria-label="Print size" class="size">
+        <button data-size="large" aria-pressed="true" aria-label="Large prints" title="Large prints"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-large"></use></svg></button>
+        <button data-size="small" aria-pressed="false" aria-label="Contact sheet" title="Contact sheet"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-small"></use></svg></button>
+      </div>
+    </div>
+    <p id="count" role="status" class="sr"></p>
+    <section class="prints" aria-label="Illustrations">
+      <article data-id="headwind" data-theme="Motion">
+        <a class="art" href="prints/headwind.png">
+          <img alt="Ivory air currents bend over a sprinter's scarlet cycling helmet against a blue field." src="thumbs/headwind.webp" width="810" height="540" fetchpriority="high" decoding="async">
+          <span class="label"><span class="number">01</span><strong>Headwind</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/headwind.txt">Read the prompt</a>
+        <p hidden>You can see the air, right down to where it bends.</p>
+        <template class="scene">Make air resistance visible. Tight, side-on sports photograph of a single adult Black woman track cyclist at full sprint, leaning low and facing RIGHT, her intent eye, strong profile, shoulder and tucked forearm filling the lower two thirds. She wears a plain, smooth scarlet aerodynamic track helmet. No goggles. The top and back of this bold red helmet form a gorgeous unbroken arc. Fierce black and ivory halftone skin and dark ink jersey on vivid pale swimming-pool blue paper. Four very fine parallel IVORY streamlines rush in from the right and bend together closely over the curved crown of the helmet, flattening into the left margin like a wind tunnel photograph. Her face stays clear. A graphic close crop with space just in front of her nose. Fast, elegant, modernist sports poster. The realism of one sharply photographed human face against pure flat color is crucial. No bikes in the background, no duplicate silhouettes, no lettering, no straps across her face, no team logos.</template>
+      </article>
+      <article data-id="birdsong" data-theme="Sound">
+        <a class="art" href="prints/birdsong.png">
+          <img alt="Magnetic tape unwinds from a black cassette into a flock of swifts on yellow paper." src="thumbs/birdsong.webp" width="810" height="540" fetchpriority="high" decoding="async">
+          <span class="label"><span class="number">02</span><strong>Birdsong</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/birdsong.txt">Read the prompt</a>
+        <p hidden>A loose strip of magnetic tape takes flight.</p>
+        <template class="scene">A field recording escaping its cassette. A single vintage black compact audio cassette with twin spool windows, torn blank ivory paper label and tiny screws is tipped slightly counterclockwise in the lower left of a vivid golden-yellow paper field. Straight-on sharply photographed halftone cutout. A SINGLE very dark loose ribbon of magnetic tape unspools from the top right corner of the cassette in one beautiful broad S curve across the middle. Halfway along, the tape curls and literally breaks into a sparse flock of recognizable black swifts, first touching the tip of the ribbon, then fanning out freely toward the upper right. Varied, photographically believable flight positions and wings, with a few larger birds near the foreground. The curved relation between tape and birds is unmistakable. Strong asymmetric, spare, graphic design. Almost entirely golden yellow and black ink, little areas of warm white. No other animals, no scenery, no musical notation, no writing on the cassette, no people or shadows.</template>
+      </article>
+      <article data-id="weather-eye" data-theme="Fieldwork">
+        <a class="art" href="prints/weather-eye.png">
+          <img alt="A black and white hurricane spirals inside an eye surrounded by coral and black dots." src="thumbs/weather-eye.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">03</span><strong>Weather Eye</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/weather-eye.txt">Read the prompt</a>
+        <p hidden>The eye of a storm sits where the pupil should be.</p>
+        <template class="scene">The eye of a tropical storm is the pupil of a human eye. An intense, impossibly close photographic crop of ONE open adult human eye looking straight out at the reader. The almond-shaped eyelids and black eyelashes run all the way across the horizontal frame. A wonderful tangible screen of dense plum-black halftone dots on a warm electric coral-pink ground describes the real skin. The whites of the eye are pale buff paper. The enormous circular iris is a beautifully sharp black and ivory overhead satellite photograph of a spiral hurricane, cloud bands circling a deep black perfectly round storm eye exactly at the center. Fine cloud structures and white froth inside the iris only. Perfect match in scale and perspective. An arresting direct gaze. No face beyond this crop, no second eye, no rings or target marks, no tears, no labels, no cosmetic advertising or lettering.</template>
+      </article>
+      <article data-id="after-hours" data-theme="Cities">
+        <a class="art" href="prints/after-hours.png">
+          <img alt="A woman rides in a yellow sunlit window between two dark blue city skylines." src="thumbs/after-hours.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">04</span><strong>After Hours</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/after-hours.txt">Read the prompt</a>
+        <p hidden>Only one window on the last train still holds daylight.</p>
+        <template class="scene">A glimpse of the morning from the last train at night. A straight-on wide photograph of the brushed steel side of a moving subway car cropped right to all four edges. The car has THREE large horizontal rounded rectangular train windows in one evenly aligned row, with slim black rubber seals, metal rivets and horizontal etched ribs. The left and right windows contain a dark nocturnal high-rise cityscape in cool indigo with a few pale specks of light. The window in the middle is filled with a blazing flat golden yellow daytime sky above the continuation of that same black skyline. A striking solitary dark halftone profile of a thoughtful adult woman passenger with her hair gathered in a bun sits inside that middle window, outlined cleanly against the gold, gazing to the right. The black buildings meet at the same level in all three panes. One magical rectangle of daylight bisecting the night. Deep ultramarine ink on the steel and everything outside that middle panel, fine visible halftone screen throughout. No extra faces, ghosting, reflections, passengers, typography, ad panels, station or words.</template>
+      </article>
+      <article data-id="cloud-service" data-theme="Everyday">
+        <a class="art" href="prints/cloud-service.png">
+          <img alt="One gray cloud rains directly into a tiny orange cup against a lavender sky." src="thumbs/cloud-service.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">05</span><strong>Local Weather</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/cloud-service.txt">Read the prompt</a>
+        <p hidden>A thundercloud makes just enough rain for one cup.</p>
+        <template class="scene">A tiny personal thunderstorm is brewing the morning coffee. Dead simple front elevation. One giant dense, beautifully photographed cumulonimbus storm cloud in midnight navy and ivory halftone hovers alone across the upper center of a clear pale lilac paper sky. The cloud pours a narrow, clean vertical curtain of dark parallel rain streaks directly INTO a very small, perfectly centered, brilliant tangerine-orange ceramic espresso cup with a small handle to the right, on its own orange saucer, low in the frame. A few orange drops rebound at the rim. Exact improbable balance of cloud and cup. The orange cup is the only warm color in this enormous empty lavender field. Give the cloud dramatic weight and dark textured undersides. Crisp photographic cutouts, hard ink boundaries, simple shapes like a witty food editorial. No lightning bolts, scenery, table, human, coffee beans, steam, face, text, logos or ornamental flourishes.</template>
+      </article>
+      <article data-id="night-map" data-theme="Fieldwork">
+        <a class="art" href="prints/night-map.png">
+          <img alt="Gold streets and a dark river trace the right wing of a pale green luna moth." src="thumbs/night-map.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">06</span><strong>Night Map</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/night-map.txt">Read the prompt</a>
+        <p hidden>The street plan of a city hides in the wing of a moth.</p>
+        <template class="scene">An extraordinary photographic natural history plate on deep near-black forest-green paper. ONE pale luna moth, straight overhead, neatly centered, two long swallow tails and feathery antennae, wings fully spread, fills the landscape frame. Gorgeous fine cream and sage green halftone photography of velvety scales with jet shadows. The left wing is a perfect natural specimen. Only the RIGHT wing contains the glowing amber street grid of an actual-looking city seen from high in the night sky. The natural wing veins become the big branching avenues. A winding river cuts through this intricate flat map, printed using saffron and cream ink, precisely clipped to the right wing silhouette. Make the bilateral shape feel continuous. The city reads at a distance. Fine paper grain in the generous dark surround. Just this beautiful moth seen against a field of dark matte ink. No light bulb, no pin, no labels or type, no frame, no other objects.</template>
+      </article>
+      <article data-id="pas-de-deux" data-theme="Motion">
+        <a class="art" href="prints/pas-de-deux.png">
+          <img alt="The black shadow of a swan meets a ballerina's pointe shoe on a red stage." src="thumbs/pas-de-deux.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">07</span><strong>Pas de Deux</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/pas-de-deux.txt">Read the prompt</a>
+        <p hidden>A dancer and a swan share a single point of balance.</p>
+        <template class="scene">One ballerina, one impossible shadow. Wide stage of uninterrupted, intensely saturated vermilion-red paper, no horizon. On the LEFT third a single full-length adult woman ballet dancer in a white feather-light classical tutu balances on the tip of one pointe shoe, her second straight leg lifted gracefully behind her in arabesque, one arm curved above her head. A sharp black and cream cutout of a beautiful real midcentury dance photograph. She faces left. From that one point of contact at her toe a solid black SHADOW spreads to the right over the otherwise empty red stage. Her cast shadow is unmistakably shaped like the silhouette of a swan, with a very long bent S neck, small head and bill, flared wings and broad black feathers. This black paper shape fills the whole right half of the frame. The only contact between the two silhouettes is at the dancer's supporting foot. Bold, graphic, theatrical. Ensure the dancer's anatomy is believable. One dancer with just two arms, two legs. No real bird, no human-shaped second shadow, no barre, stage curtains, floor markings or letterforms.</template>
+      </article>
+      <article data-id="slow-mail" data-theme="Everyday">
+        <a class="art" href="prints/slow-mail.png">
+          <img alt="A snail carries a sealed airmail envelope instead of a shell." src="thumbs/slow-mail.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">08</span><strong>Slow Mail</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/slow-mail.txt">Read the prompt</a>
+        <p hidden>An express delivery takes its time.</p>
+        <template class="scene">A giant snail delivering a single letter. A calm, wry still life on a wide unbroken field of very bright light pistachio green paper. Side-on macro halftone photograph of the long pebbly black and ivory body of ONE garden snail gliding to the RIGHT across the lower third, two graceful extended eye stalks, one fine horizontal slime trail. In place of its round shell it carries ONE bulky white paper AIRMAIL ENVELOPE on its back. It is an oversized crisp rectangular closed envelope, flap facing us, tilted back very slightly, with alternating vivid red and navy-blue diagonal stripes on the border, a red wax seal at the triangle's point, real torn paper fibers. The creature is fully in frame and fills most of the width. A few tiny black horizontal speed lines comically trail the envelope to the left. This deliberate physical substitution is the sole joke. No ordinary snail shell, no stamps, lettering, writing, emblems, leaves, human, logos or scenery. Beautiful generous space above.</template>
+      </article>
+      <article data-id="stitch" data-theme="Cities">
+        <a class="art" href="prints/stitch.png">
+          <img alt="Red thread bridges two torn sides of a printed map across a blue river." src="thumbs/stitch.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">09</span><strong>A Stitch Across Town</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/stitch.txt">Read the prompt</a>
+        <p hidden>One strand of thread holds two riverbanks together.</p>
+        <template class="scene">One urban river being sewn shut. Directly overhead, a detailed old city street map in charcoal and cream with many tiny real photomechanical blocks, railway lines and alleyways but absolutely NO words. A broad, gently curving and irregular strip has been torn out of the map from top to bottom, revealing brilliant flat French blue paper underneath. This gap is the river. Its two clearly ragged deckle edges catch the paper fibers. One real, thick, luminous scarlet cotton thread crosses the blue gulf back and forth like widely spaced surgical stitches, piercing the torn banks, leaving a series of five little diagonal bridges visible in the paper. A long silver sewing needle lies on the cream map on the lower right bank still visibly threaded with the loose red tail of the final stitch. The scale jump from a map to a tangible tactile repair is immediate. Cropped all the way to the edges. No hands, no extra spools, no words, no readable map labels or street signs, no pins, compass, title or arrows.</template>
+      </article>
+      <article data-id="bassline" data-theme="Sound">
+        <a class="art" href="prints/bassline.png">
+          <img alt="A drumstick strikes a snare and orange dust rises into a high mountain range." src="thumbs/bassline.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">10</span><strong>Bassline</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/bassline.txt">Read the prompt</a>
+        <p hidden>One strike lifts a mountain range off a drumhead.</p>
+        <template class="scene">Make a split second of percussion visible. Perfect side elevation, a deep jet-black paper field. Running all the way across the bottom quarter is a close-cropped horizontal snare drum, taut ivory skin and a sliver of its photoreal silver rim, two chrome lugs rendered in dense white-on-black newsprint halftone. From the top right edge a single slender ivory wooden drumstick descends diagonally. The round bead on its tip just strikes the membrane at right of center. At this instant a fine layer of brilliant safety-orange powder on the drumhead is suspended in midair, forming an improbably precise and breathtaking silhouette of a long jagged Alpine mountain range, high peaks and orange ridges made entirely from individual flecks of pigment with black gaps between the grains. Orange particles scatter and dissolve high on the left. The mountain shape reads clearly in the airborne dust. Stroboscopic photographic still, dramatic rich matte ink and delicate pinpoints against empty black. No hands, scenery, lettering, charts, fireworks, smoke, LED glow or musical symbols.</template>
+      </article>
+      <article data-id="fireline" data-theme="Fieldwork">
+        <a class="art" href="prints/fireline.png">
+          <img alt="Flame separates living pines from the charred forest on the shaft of a match." src="thumbs/fireline.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">11</span><strong>Fireline</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/fireline.txt">Read the prompt</a>
+        <p hidden>A forest grows along the unburned end of a match.</p>
+        <template class="scene">A forest fire on the scale of a matchstick. A single very large, real wooden match lies perfectly horizontal against blank warm bone paper, the charred bulb on the left, the untouched squared wooden end on the right. Its thin shaft spans almost the whole width just below the center. Growing directly from the TOP EDGE of this matchstick is a tiny but perfectly photographic forest skyline. On the left only a few bare spindly black tree skeletons grow out of blackened wood. On the right a dense stand of rich bottle-green evergreen trees rises from clean wood. Between them, at the exact advancing edge of the charcoal, one single vivid vermilion flame consumes the first pine. A faint thin wisp of charcoal smoke trails up and left. A beautiful spare horizontal still life, intricate photogravure of bark, needles and black char, no tabletop, no ground plane, no floating forest, no box, no people or lettering.</template>
+      </article>
+      <article data-id="open-water" data-theme="Motion">
+        <a class="art" href="prints/open-water.png">
+          <img alt="A red boat parts a silver zipper along its white wake in the blue sea." src="thumbs/open-water.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">12</span><strong>Open Water</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/open-water.txt">Read the prompt</a>
+        <p hidden>A boat unzips the sea as it moves through it.</p>
+        <template class="scene">Perfectly vertical aerial photograph looking down at a tiny sleek white motorboat racing toward the TOP of the frame on a vast deep ultramarine ocean. The boat sits on the centerline slightly ABOVE halfway. Its white V-shaped wake is the two opening sides of a giant silver ZIPPER. From the bottom two corners, two parted rows of distinct ivory metal zipper teeth run along the inner edges of the foaming wake, converging at the stern. Above the boat a single narrow line of CLOSED interlocked zipper teeth leads to the top edge. The boat occupies the slider position. This is the whole visual joke. Give the boat one vivid vermilion deck, tiny crisp photographic details and a dark windscreen. Real white sea froth and cobalt halftoned ripples merge with the flat silhouettes of magnified zipper teeth. Very graphic, almost abstract at first glance. Blue ink beyond the trim, no shoreline or horizon, no separate zipper pull, no words, text or extra boats.</template>
+      </article>
+      <article data-id="canopy" data-theme="Cities">
+        <a class="art" href="prints/canopy.png">
+          <img alt="Green foliage spills from a single window in a gray apartment block." src="thumbs/canopy.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">13</span><strong>Canopy</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/canopy.txt">Read the prompt</a>
+        <p hidden>One tenant lets a small forest out the window.</p>
+        <template class="scene">One unruly garden breaking the grid of a modernist apartment block. Straight-on telephoto architectural photograph of a single repetitive residential facade filling the entire wide image. A rigorous flat grid of about six columns and four stories of identical deep blue-black rectangular windows with pale cool gray concrete mullions, sharp halftone shadows, printed dark glass and slim frames, all the way to all four edges. In ONE opening slightly to the right of center on the second row a dense, almost impossibly lush tree in brilliant chartreuse and leaf-green and many little sprays of leaves bursts outward through the window. Long sunlight-tipped vines cascade over the wall and drape down past the window immediately below. An eruption of warm organic botanical detail against a very orderly cold grey-blue piece of city. Treat the plant as a carefully scissor-cut vintage botanical photograph. Make that one green mass large, bright and legible. No gardens anywhere else, no sky, road, people, balconies, text or extraneous marks.</template>
+      </article>
+      <article data-id="bloom" data-theme="Sound">
+        <a class="art" href="prints/bloom.png">
+          <img alt="The brass bell of a gramophone opens into a red poppy against blue paper." src="thumbs/bloom.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">14</span><strong>In Bloom</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/bloom.txt">Read the prompt</a>
+        <p hidden>The bell of a gramophone opens into a poppy.</p>
+        <template class="scene">A vintage gramophone flowering. An extreme close, low-angle photographic study of one old brass phonograph horn on an otherwise absolutely empty field of pale clear sky blue ink. From the very bottom LEFT corner a gracefully curved brass tube in black and warm ochre photogravure sweeps diagonally up and right. It widens into the huge trumpet bell facing the viewer at a slight angle in the upper right. The flared metal rim of this one bell has literally become the scalloped scarlet tissue paper petals of a single enormous red field poppy. The petal folds radiate from the inky black throat, which is a tight ring of real black flower stamens. We see deeply into both horn and flower at once. Close enough to see every fold, dot and black seed. The mouth of this extraordinary instrument takes up much of the right two thirds. An exuberant slash of scarlet red set off by pure sky blue space. No stem, leaves, vase, turntable base, second bloom, people, notes, music symbols, lettering or decor.</template>
+      </article>
+      <article data-id="running-time" data-theme="Everyday">
+        <a class="art" href="prints/running-time.png">
+          <img alt="The tick marks on a silver watch float off as dandelion seeds against green." src="thumbs/running-time.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">15</span><strong>Running Time</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/running-time.txt">Read the prompt</a>
+        <p hidden>The minute marks of a watch drift away on the wind.</p>
+        <template class="scene">Time getting away. A huge vintage steel wristwatch with a nearly empty ivory face photographed from directly above at a forty-five degree angle occupies the lower LEFT side of a field of rich leaf green ink. Its worn metal bracelet exits the bottom left corner. It has two slim plain black clock hands and a simple pattern of dark radial tick marks without numerals. On the UPPER RIGHT arc of its dial, the last six tick marks have lifted free, transforming into delicate fluffy white dandelion seeds blowing diagonally to the upper RIGHT corner. Each airborne seed has a straight black stem identical to one of the missing ticks and a tiny umbrella of paper-white botanical hairs at its end. A single school-bus-yellow sweep hand points to the new empty gap. Crisp antique macro photograph of the bezel, tactile black dots on the silver surfaces. The seeds are sparse and beautifully isolated on the green field. No words, digits, dial branding, people, hands wearing the watch, second watch or flower head.</template>
+      </article>
+      <article data-id="daybreak" data-theme="Everyday">
+        <a class="art" href="prints/daybreak.png">
+          <img alt="A blood orange sets over a teal sea with a trail of orange reflections." src="thumbs/daybreak.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">16</span><strong>Daybreak</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/daybreak.txt">Read the prompt</a>
+        <p hidden>A blood orange dips below the horizon.</p>
+        <template class="scene">Breakfast at sea. A huge photographic cross section of one brilliant blood orange, perfectly round ruby pulp and a narrow ring of golden rind, replaces the setting sun above a vast azure ocean. The perfectly level horizon runs straight across the frame a little below center, cutting off the bottom third of that one enormous disk of citrus. A thirsty flat field of light peach-pink ink fills the sky. In the lower portion, dark petrol-blue and cyan choppy waves photographed at water level are rendered with emphatic old newspaper dots and strong black contrast. An irregular ladder of torn, thin vermilion and tangerine paper glints runs vertically down the sea beneath the orange, reflecting the fruit all the way to the bottom edge. Red juicy cells caught in high-contrast halftone, translucent pith, tiny imperfections in the rind. Gorgeous color and fearless scale, intimate and monumental at once. No actual sun, other fruit, cutlery, clouds, boats, coast, text or birds.</template>
+      </article>
+      <article data-id="sounding" data-theme="Sound">
+        <a class="art" href="prints/sounding.png">
+          <img alt="Thin arcs of sound reach from a tiny red diver to a huge blue whale's face." src="thumbs/sounding.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">17</span><strong>Sounding</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/sounding.txt">Read the prompt</a>
+        <p hidden>A diver sends a signal across the gap.</p>
+        <template class="scene">The scale of listening in the deep sea. An extreme close-up of a magnificent real humpback whale entering from the left, only its huge textured blunt head, pale pleated throat and one dark alert eye in frame, filling the left two thirds as a monumental photographic cutout. Rich marine blue shadows and pale turquoise halftone light. On the right in open water hangs one TINY adult scuba diver in a perfectly recognizable scarlet suit with two flippers and a single air tank, a thin trail of small ivory bubbles from their mask. The tiny diver faces the whale. Three elegant very thin partial circular cream sound-wave contours expand from the diver's little handheld transducer toward the whale, stopping just at its skin. Feel the immense silent distance between their two faces. Ink-black teal water, no seafloor, no rays of sunlight, no other animals or people, no words, no measurement marks, no whale teeth. Let that red diver be small but instantly legible.</template>
+      </article>
+      <article data-id="whorl" data-theme="Fieldwork">
+        <a class="art" href="prints/whorl.png">
+          <img alt="The grain of a tree trunk loops into the ridges of a thumbprint." src="thumbs/whorl.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">18</span><strong>Whorl</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/whorl.txt">Read the prompt</a>
+        <p hidden>A fingerprint takes the place of a tree's growth rings.</p>
+        <template class="scene">A tree's fingerprint. Against flat, acid golden-yellow paper, a single dramatically enlarged irregular round cross-section of an old tree trunk is seen straight-on. The deeply furrowed rough bark is a razor-sharp dark umber-and-ivory halftone photograph like an antique field guide. The specimen fills most of the frame and crosses the top and bottom edges a little, set to the right of center. Its pale freshly sawn interior has growth rings, but toward the middle the concentric contours smoothly turn into the very distinct LOOP AND WHORL RIDGES OF ONE BLACK INK HUMAN THUMBPRINT, a strong central spiral with forks and little breaks in the ink, slightly diagonal, very legible from far away. Only one continuous set of lines across the wood. One deep natural radial split nicks the outer rings on the left. An exquisite organic black-and-ivory engraving on intense yellow. The entire proposition is the similarity between these two kinds of lines. No hands or fingers, labels, leaves, magnifier, stump in perspective, axes, shadow, texture overlays or second specimen.</template>
+      </article>
+      <article data-id="night-shift" data-theme="Cities">
+        <a class="art" href="prints/night-shift.png">
+          <img alt="A pedestrian in a red coat crosses a street striped like a piano keyboard." src="thumbs/night-shift.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">19</span><strong>Night Shift</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/night-shift.txt">Read the prompt</a>
+        <p hidden>A pedestrian plays one note on the way home.</p>
+        <template class="scene">A zebra crossing that doubles as a giant piano keyboard. A razor sharp, strictly vertical photograph looking straight down on sunlit charcoal asphalt. A graphic row of broad parallel ivory crosswalk stripes runs across the entire photograph, cropped strongly at left and right. The stripes run vertically, long like piano keys. Short rich black piano keys perfectly interrupt their upper ends in the characteristic groups of two and three. The black keys each have a fine ivory paper edge and no shadows. Exactly ONE woman in a luminous vermilion trench coat in mid-stride is crossing the frame from left to right on one white stripe. Tiny black shoes, dark hair, viewed from directly above. Her distinct long and very dark cast shadow angles down and left over several ivory and charcoal stripes. Sole accent is her brilliant red coat. Strong overhead scale, tactile gritty ink on asphalt, austere urban photography transformed by just a few pieces of paper. No piano case, vehicles, street signs, curb, type, other pedestrians, sound symbols or notation.</template>
+      </article>
+      <article data-id="switchback" data-theme="Motion">
+        <a class="art" href="prints/switchback.png">
+          <img alt="A skier leaves an angular trail of white powder across a violet mountain." src="thumbs/switchback.webp" width="810" height="540" loading="lazy" decoding="async">
+          <span class="label"><span class="number">20</span><strong>Switchback</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/switchback.txt">Read the prompt</a>
+        <p hidden>One skier carves a lightning bolt into the snow.</p>
+        <template class="scene">The speed of a lightning strike on a mountain. Directly overhead, a high aerial photograph looking straight down a vast diagonal alpine snowfield. Its entire shadow side is flooded with saturated electric violet-blue ink with subtle photographic snow grain and faint ridges. A very small lone downhill skier in a safety yellow jacket, black pants and two parallel black skis near lower right is kicking up a dramatic burst of powder on the last turn. ONE broad white ribbon of freshly carved snow runs from the upper left edge to the exact backs of their skis in a crisp, exaggerated zigzag, two abrupt hairpin turns so the physical track itself has the unmistakable tapering silhouette of a lightning bolt. Full ivory ink on the inside edge and a beautiful granular white spray drifting off the outside of each bend. The trail stops at the skier. Vast and fierce like a Swiss winter sports poster, great geometry and one tiny human. No horizon, sky, pines, lifts, ski gates, storm clouds, actual electricity, lettering or sponsors.</template>
+      </article>
+    </section>
+  </main>
+  <footer class="page">
+    <div><b>Halftone Collage</b> by <a href="https://github.com/KyleBuildsAI">KyleBuildsAI</a></div>
+    <a href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.0.0/halftone-gallery.zip" class="collection">Download all 20 prints &amp; prompts <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg></a>
+    <a href="#top">Back to top &uarr;</a>
+  </footer>
+
+  <template id="brief">Use case: stylized-concept. Art director's brief: a single original, landscape 3:2 cover illustration for one idea in an exceptionally well-designed independent engineering journal. Flat editorial photomontage, physical halftone photography carefully cut out and printed with vivid spot inks on fibrous paper. Confident cut silhouettes, dramatic scale, deliberate negative space, fine print grain, thin precise schematic marks, crisp focal point. Sophisticated, restrained, optically balanced full bleed art, striking when seen small. Every mark should advance this specific story. No glossy 3D, no isometric view, no games, no brains, robots or cyber doodles, no sci-fi lighting, no ornamental type, no board or mockup frame, no watermark. DO NOT add a title, body copy or captions.</template>
+  <dialog id="lightbox" aria-labelledby="print-title">
+    <div class="dialog-head">
+      <span class="small" id="print-meta"></span>
+      <div class="controls">
+        <button type="button" id="previous" aria-label="Previous print" title="Previous print (left arrow)"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-prev"></use></svg></button>
+        <span id="position" class="small"></span>
+        <button type="button" id="next" aria-label="Next print" title="Next print (right arrow)"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-next"></use></svg></button>
+        <button type="button" class="close" aria-label="Close print" title="Close (Esc)" autofocus><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      </div>
+    </div>
+    <div class="spread">
+      <div class="viewer">
+        <a id="full" target="_blank" rel="noopener" aria-label="View original PNG in a new tab">
+          <img id="original" alt="" width="1536" height="1024">
+          <span><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-expand"></use></svg></span>
+        </a>
+        <div class="file-actions">
+          <a id="save" download><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg> <span>Download PNG</span></a>
+          <button type="button" id="share"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-link"></use></svg> <span>Copy link</span></button>
+          <span class="small dimensions">1536 &times; 1024</span>
+        </div>
+      </div>
+      <section class="notes">
+        <h2 id="print-title" aria-live="polite"></h2>
+        <p id="caption"></p>
+        <div class="switches" role="group" aria-label="Edit the image prompt">
+          <button data-part="scene" aria-pressed="true">Scene</button>
+          <button data-part="brief" aria-pressed="false">Style brief</button>
+          <button id="reset" hidden>Reset edits</button>
+        </div>
+        <label class="sr" id="editor-label" for="editor">Scene</label>
+        <textarea id="editor" rows="9" spellcheck="false"></textarea>
+        <p class="hint" id="explain">Edit either part. Copy includes both.</p>
+        <div class="prompt-actions">
+          <button class="primary" id="copy"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy full prompt</span></button>
+          <a id="txt" target="_blank" rel="noopener">Original .txt <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></a>
+        </div>
+      </section>
+    </div>
+    <p class="sr feedback" role="status"></p>
+  </dialog>
+
+  <dialog id="setup" aria-labelledby="setup-title">
+    <div class="dialog-head">
+      <span class="small">Codex skill</span>
+      <button class="close" aria-label="Close installation" autofocus><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </div>
+    <section>
+      <h2 id="setup-title">Get the skill</h2>
+      <p>Turn a short idea into a print like these. Paste this in Codex to install the skill from GitHub.</p>
+      <div class="snippet">
+        <code id="install-command">$skill-installer Install https://github.com/KyleBuildsAI/halftone-collage/tree/main/skills/halftone-collage</code>
+        <button data-copy="install-command" aria-label="Copy installation prompt"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy</span></button>
+      </div>
+      <h3>Try it in Codex</h3>
+      <div class="snippet">
+        <code id="sample">$halftone-collage Illustrate a field recording escaping from a cassette. Make the loose tape turn into a flock of swifts.</code>
+        <button data-copy="sample" aria-label="Copy example prompt"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy</span></button>
+      </div>
+      <p class="hint">Image generation requires a compatible Codex setup. You can also ask for just the prompt.</p>
+      <details>
+        <summary>Install from the ZIP</summary>
+        <p>Extract the <code>halftone-collage</code> folder into <code>$HOME/.agents/skills/</code>. The file <code>SKILL.md</code> should sit directly inside that folder. Restart Codex if the skill does not appear. <a href="https://learn.chatgpt.com/docs/build-skills">Codex skill guide</a></p>
+      </details>
+      <div class="prompt-actions">
+        <a class="primary" href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.0.0/halftone-collage.zip"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg> Download skill ZIP</a>
+        <a href="https://github.com/KyleBuildsAI/halftone-collage/tree/main/skills/halftone-collage">Read the skill <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></a>
+      </div>
+    </section>
+    <p class="sr feedback" role="status"></p>
+  </dialog>
+</body>
+</html>

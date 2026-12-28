@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Halftone Collage | The prompt book</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f5ed;--rule:#b8b7ad;--ink:#171814;--punch:#f5532a;--mono:'Cascadia Mono',Consolas,'Courier New',monospace}
+body{font:16px/1.46 'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--paper);margin:0;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:0}a{color:inherit;text-underline-offset:3px}a:hover{text-decoration-color:var(--punch)}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1458bc;outline-offset:4px}button:disabled{opacity:.4;cursor:default}::selection{background:#f9cd90;color:#111}
+h1,h2,h3,p,figure{margin:0}button,a{touch-action:manipulation}button{font-weight:600}button svg{vertical-align:middle;flex:none}button[hidden],[hidden]{display:none!important}
+.wrap{width:min(1480px,92vw);margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:29px 0 25px;gap:14px;border-bottom:2px solid var(--ink)}
+.wordmark{display:flex;align-items:center;gap:17px}.logo{width:48px;height:48px;position:relative;background-color:var(--punch);border-radius:50%}.logo::after{content:'';position:absolute;inset:0 9px 0 -9px;background-image:radial-gradient(circle,#171814 1.3px,transparent 1.6px);background-size:4px 4px;border-radius:50%}
+h1{font:700 clamp(30px,3.2vw,49px)/1 Georgia,'Times New Roman',serif;letter-spacing:-.064em}
+.over,.tag,.number,.small,summary{font:600 12px/1.38 var(--mono);letter-spacing:.065em;text-transform:uppercase}
+.ed{font:600 12px/1.35 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:#616258;border-left:1px solid var(--rule);padding-left:20px;margin-left:7px}
+.toolbar,.group,nav,.label{display:flex;align-items:center;gap:12px}.solid,.soft{display:inline-flex;justify-content:center;align-items:center;gap:12px;border-radius:5px;padding:12px 17px;line-height:1.2;min-height:44px;font-size:14px;letter-spacing:-.015em}
+.solid{background:var(--ink);color:#fff}.solid:hover{background:#36372f}.soft{border:1px solid var(--rule)}.soft:hover,.arrow:hover{background:#e9e6da}
+main{display:grid;grid-template-columns:minmax(0,1.41fr) minmax(370px,1fr);gap:clamp(30px,3.7vw,65px);padding:32px 0 25px}
+#art{width:100%;display:block;aspect-ratio:3/2;object-fit:contain;background:#dfdbcd;cursor:zoom-in;position:relative}
+#art img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:15px}
+figcaption h2{font-size:clamp(23px,2.5vw,37px);line-height:1;letter-spacing:-.055em}figcaption .group{gap:16px}
+.number{color:#585b51;font-size:13px;letter-spacing:.02em}.arrow{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:50%}
+#thumbs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin-top:22px}
+.thumb{display:block;position:relative;overflow:visible;background:#dfddd1} .thumb img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.thumb:hover{outline:1px solid #67665e;outline-offset:2px}.thumb[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:3px}
+.right{display:flex;flex-direction:column;min-width:0} .tag{display:flex;align-items:center;gap:9px;color:#55564e;margin-top:2px}
+.swatch{width:13px;height:13px;border:1px solid #0002;border-radius:50%}.right h2{font:600 clamp(27px,2.5vw,40px)/1.06 Georgia,serif;letter-spacing:-.049em;margin:12px 0 10px;text-wrap:balance}
+.sub{color:#484a41;font-size:clamp(16px,1.24vw,20px);letter-spacing:-.014em;line-height:1.4;max-width:54ch;text-wrap:pretty}
+#tabs{display:flex;gap:clamp(12px,1.7vw,28px);border-bottom:1px solid var(--rule);margin:21px 0 12px}
+#tabs button{color:#606257;font-size:14px;padding:11px 0;border-bottom:3px solid transparent;margin:0 0 -1px}
+#tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--punch)}#tabs button:hover{color:var(--ink)}
+#copytext{font:16px/1.56 var(--mono);word-break:normal;white-space:pre-wrap;letter-spacing:-.033em;overflow-wrap:anywhere;max-height:clamp(270px,26vw,425px);overflow-y:auto;margin:0 0 15px;padding:5px 12px 9px 0;scrollbar-color:#9c9d92 #e9e6db;scrollbar-width:thin}
+#copytext:focus-visible{outline:1px dashed #707165;outline-offset:3px}.commands{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.commands a{font-size:14px;font-weight:600}.help{font-size:14px;color:#515247;line-height:1.5}
+#copy{gap:20px}.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:26px 0 35px;border-top:1px solid var(--rule)}
+.guides article{border-left:1px solid var(--rule);padding-left:24px}.guides article:first-child{border:0;padding:0}.guides .small{display:block;margin-bottom:10px}.guides p{color:#505247;max-width:45ch}
+footer{padding:18px 0 32px;display:flex;justify-content:space-between;gap:14px;align-items:baseline;border-top:1.5px solid var(--ink);font-size:13px;color:#595b51;flex-wrap:wrap}
+dialog{width:min(720px,94vw);max-width:100%;max-height:95dvh;overscroll-behavior:contain;background:var(--paper);color:var(--ink);border:0;padding:clamp(20px,3.5vw,40px);border-radius:7px;box-shadow:0 12px 60px #0002}
+dialog::backdrop{background:rgba(13,13,10,.8)}body:has(dialog[open]){overflow:hidden}
+.dialogtop{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-bottom:14px}dialog h2{font:700 32px/1.1 Georgia,serif;letter-spacing:-.045em}dialog .arrow{flex:none}
+dialog p{margin:12px 0}.label{font-size:15px;font-weight:bold;justify-content:space-between;margin:18px 0 8px}.minor{font-size:13px;text-decoration:underline;text-underline-offset:3px;color:#52584a}
+textarea{border:1px solid var(--rule);resize:vertical;display:block;width:100%;background:#fffef9;font:15px/1.45 var(--mono);padding:13px;border-radius:4px;min-height:120px}
+#mine{min-height:178px}details{border-top:1px solid var(--rule);margin:15px 0}summary{cursor:pointer;padding:13px 0}details textarea{min-height:220px}
+#draftactions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}#draftactions span{font:13px/1.35 var(--mono);color:#5e6156}
+#lightbox{width:97vw;max-height:96dvh;padding:0;overflow:hidden;background:transparent;box-shadow:none}#lightbox img{display:block;margin:auto;width:auto;height:auto;max-width:97vw;max-height:95dvh;object-fit:contain;cursor:zoom-out}#lightbox button{position:absolute;top:10px;right:15px;background:#fff;color:#111}
+@media(max-width:1070px){main{grid-template-columns:1.12fr 1fr;gap:28px;padding-top:25px}#copytext{max-height:265px;font-size:14px}.ed{display:none}.commands{gap:12px}.guides{gap:22px}.guides article{padding-left:18px}#thumbs{gap:8px}.right h2{font-size:30px}}
+@media(max-width:830px){.wrap{width:min(94vw,740px)}header{padding:19px 0}.logo{width:34px;height:34px;margin-left:6px}.wordmark{gap:10px}.right h2{font-size:32px}.group{gap:10px}
+main{grid-template-columns:1fr;gap:27px;padding:19px 0 23px}.sub{font-size:17px}#copytext{max-height:325px;font-size:15px}#tabs{gap:24px;margin-top:12px}#thumbs{margin-top:17px}.guides{grid-template-columns:1fr;gap:15px}.guides article{border:0;padding-left:0}.guides .small{margin-bottom:5px}.guides p{max-width:none}.solid{padding:11px 14px}}
+@media(max-width:550px){.wrap{width:calc(100% - 32px)}.toolbar .wide{display:none}.wordmark{gap:9px}.logo{width:27px;height:27px;margin-left:4px}.logo::after{inset:0 6px 0 -6px}.toolbar .solid{font-size:13px;gap:5px;padding:10px;min-height:38px}h1{font-size:26px}header{gap:7px}.right h2{font-size:29px}.number{font-size:11px}.arrow{width:34px;height:34px}figcaption{margin-top:14px}figcaption .group{gap:10px}.thumb[aria-pressed=true]{outline-offset:2px}#thumbs{gap:7px}.tag,.small{font-size:11px}#tabs{gap:17px}#tabs button{font-size:13px}#copytext{font-size:14px;max-height:274px}.commands a{font-size:13px}.sub{font-size:16px}.guides p{font-size:15px}.label{align-items:baseline;flex-wrap:wrap;gap:6px}dialog h2{font-size:27px}}
+@media(max-width:370px){.logo{display:none}h1{font-size:23px}.toolbar .solid{gap:4px}.wrap{width:calc(100% - 26px)}#tabs{gap:12px}#tabs button{font-size:12px}.commands{gap:16px}.commands .solid{padding:10px}.right h2{font-size:26px}}
+#tabs #expand{margin-left:auto;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+#tabs #expand[aria-expanded=true]{background:#e3e4d9}
+#copytext.expanded{max-height:none;overflow-y:visible}
+#message:not(:empty){margin-top:10px}
+@media(max-width:465px){#tabs{gap:13px}#tabs:has([data-mode="edit"]:not([hidden])){gap:10px}.commands{gap:13px}}
+@media(max-width:380px){#tabs{gap:10px}#tabs:has([data-mode="edit"]:not([hidden])){gap:7px}#tabs button{font-size:11px}.commands a{font-size:12px}.commands{gap:10px}#copy{gap:10px;padding:11px}.number{white-space:nowrap}}
+.toolbar .solid{white-space:nowrap}
+.howto{display:flex;gap:20px;align-items:center;border-top:1px solid var(--rule);padding:21px 0 25px}.howto code{display:block;font:15px/1.5 var(--mono);letter-spacing:-.025em;flex:1}.howto code b{color:#92320f}.howto button{font-size:13px;white-space:nowrap}
+@media(max-width:820px){.howto{align-items:flex-start;flex-direction:column;gap:8px}}
+@media(max-width:418px){.longname{display:none}.toolbar .solid{padding:10px 12px}h1{font-size:24px}.logo{width:25px;height:25px}.wordmark{gap:8px}}
+@media(max-width:354px){h1{font-size:22px}.logo{display:none}.wrap{width:calc(100% - 26px)}}
+</style></head>
+<body><div class="wrap">
+<header>
+<div class="wordmark"><span class="logo" aria-hidden="true"></span><h1>Halftone Collage</h1><span class="ed">The prompt book</span></div>
+<div class="toolbar"><button class="solid" id="open" aria-label="Write a new prompt"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><span>New<span class="longname"> prompt</span></span></button></div>
+</header>
+<main>
+<div>
+<figure>
+<button id="art" aria-label="Enlarge illustration"><img id="mainImage" alt="" width="1536" height="1024"></button>
+<figcaption>
+<div class="group"><span class="number" id="number"></span><h2 id="name"></h2></div>
+<nav aria-label="Browse illustrations"><button id="prev" class="arrow" aria-label="Previous illustration"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="arrow" id="next" aria-label="Next illustration"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></nav>
+</figcaption>
+</figure>
+<nav id="thumbs" aria-label="All illustrations"></nav>
+<div id="versions" hidden class="help" style="margin-top:16px"><button id="toggle" class="minor">View first pass</button> &nbsp; / &nbsp; <span id="which"></span></div>
+</div>
+<section class="right" aria-labelledby="technique">
+<div class="tag"><span class="swatch"></span><span id="set"></span></div>
+<h2 id="technique"></h2>
+<p class="sub" id="why"></p>
+<div id="tabs" role="group" aria-label="Prompt section">
+<button data-mode="full" aria-pressed="true">Full prompt</button>
+<button data-mode="base" aria-pressed="false">Shared opening</button>
+<button data-mode="scene" aria-pressed="false">Scene</button>
+<button data-mode="edit" aria-pressed="false" hidden>Edit</button>
+<button id="expand" aria-label="Expand prompt" title="Expand prompt" aria-expanded="false" aria-controls="copytext"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+</div>
+<div id="copytext" role="region" aria-label="Exact prompt" tabindex="0"></div>
+<div class="commands"><button class="solid" id="copy"><span>Copy full prompt</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></svg></button><a id="textFile" href="" download>Save .txt</a><a id="imageFile" href="" target="_blank" rel="noopener">Open PNG</a></div>
+<div role="status" class="help" id="message"></div>
+</section>
+</main>
+<section class="guides" aria-label="How to write another prompt">
+<article><b class="small">01 &nbsp; Keep the print brief</b><p>The seven Frontier illustrations use the same opening paragraph. It sets the paper, ink, halftone dots, crop and level of detail.</p></article>
+<article><b class="small">02 &nbsp; Invent a new scene</b><p id="take"></p></article>
+<article><b class="small">03 &nbsp; Test it small</b><p>Look at the thumbnails. Can you see the action at that size? If the idea disappears, simplify the shapes before adding detail.</p></article>
+</section>
+<div class="howto"><span class="small">Try it in Codex</span><code id="command"><b>$halftone-collage</b> Make a cover about the moment a record groove becomes sound.</code><button class="minor" id="copyCmd">Copy example</button></div><div role="status" id="cmdStatus" class="help"></div>
+<footer><span>Generated with ChatGPT's built-in image generator. One prompt per original plate.</span><span><a href="frontier-prompts.txt" target="_blank" rel="noopener">All seven original prompts</a> &nbsp; / &nbsp; <a href="../SKILL.md" target="_blank" rel="noopener">Skill instructions</a></span></footer>
+</div>
+<dialog id="studio" aria-labelledby="newTitle">
+<div class="dialogtop"><h2 id="newTitle">A new illustration</h2><button class="arrow closer" aria-label="Close prompt editor"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<p>Keep the common opening and write the action you want someone to see. Describe the crop, the instant of contact and the one thing that gets color.</p>
+<div class="label"><label for="mine">Your scene</label><button class="minor" id="borrow">Use this scene</button></div>
+<textarea id="mine" placeholder="A seamstress pulls one bright blue thread through two halves of a torn map. Her needle is just emerging at the point where two broken roads meet. Tight overhead crop, black streets and warm paper. No words."></textarea>
+<details id="opening"><summary>Edit the shared opening</summary>
+<textarea id="lead" aria-label="Shared opening"></textarea>
+<p class="help">Change the aspect ratio or publication here. If you want a title, remove the exclusions on typography and supply the exact words.</p><button class="minor" id="revert">Restore original opening</button></details>
+<div id="draftactions"><button class="solid" id="copyDraft" disabled>Copy assembled prompt</button><span id="length"></span></div>
+<p class="help" id="studioMsg" role="status">Paste the assembled prompt into your image generator. This offline page only prepares the text. Drafts last until you reload.</p>
+</dialog>
+<dialog id="lightbox" aria-label="Large illustration"><button class="arrow closer" aria-label="Close large illustration">&#x2715;</button><img id="large" alt=""></dialog>
+<script id="library" type="application/json">{"base":"Use case: stylized-concept. Art director's brief: a single original, landscape 3:2 cover illustration for one idea in an exceptionally well-designed independent engineering journal. Flat editorial photomontage, physical halftone photography carefully cut out and printed with vivid spot inks on fibrous paper. Confident cut silhouettes, dramatic scale, deliberate negative space, fine print grain, thin precise schematic marks, crisp focal point. Sophisticated, restrained, optically balanced full bleed art, striking when seen small. Every mark should advance this specific story. No glossy 3D, no isometric view, no games, no brains, robots or cyber doodles, no sci-fi lighting, no ornamental type, no board or mockup frame, no watermark. DO NOT add a title, body copy or captions.","edit":"Use case: precise-object-edit. Correct a single printing detail in the provided record-player illustration. Reroute ONLY the thin red line leading INTO the needle. Completely remove the thin red line that currently runs horizontally from the left border to the needle. Restore the natural black ring texture underneath it. Instead, a single thin vermilion line enters at the BOTTOM edge of the black record, directly below and a little to the left of the needle. It curves UPWARD in the same circular arc as its neighboring fine ivory record grooves. It traces exactly ONE groove, tangent and parallel to the adjacent grooves, until it meets the tip of the stylus. Exactly at the needle tip this red line turns to the right and joins the EXISTING orange-red waveform. Keep that outgoing waveform, stylus, tonearm, record silhouette, crop, aspect ratio, bold ink densities, gritty physical halftone dots and ivory paper unchanged. One continuous signal, no other red lines or additions. No text.","plates":[{"id":"eject","name":"Eject","title":"The one substitution","how":"Two relay runners pass a stick of RAM. The pose explains the handoff, so the piece of memory can carry all the color.","take":"Describe a familiar action. Replace just the object that changes hands.","color":"#c4eb35","alt":"Two white halftone hands pass a bright green stick of RAM across a black background.","scene":"A live handoff between two incompatible language models. Create a punchy sports photograph of two disembodied adult human runner's forearms entering from opposite edges of frame. On the left an adult relay runner hands the baton to another runner on the right in a baton exchange. The baton is a single impossibly small, brilliantly glowing acid-chartreuse rectangular slab of DENSE DIGITAL MEMORY, with gold contacts and visible microchips, between the fingertips, like a precious tiny strip of computer RAM. It is central, sharply defined and recognizable, the only colorful object. Left sleeve in a pattern of tiny squares, right sleeve dotted. The athletic hands are printed in gritty white halftone on rich black paper, casting directional photocopied speed streaks. Gorgeous clean negative space, emotional suspended instant before the pass. Anatomically correct hands. No laptop, no faces. No words, numbers, letters or logos."},{"id":"rehearsal","name":"Ghost Shift","title":"One path stays in focus","how":"The pale windows show what could have happened. A single orange path shows which outcome the agent chose.","take":"Give alternatives the same visual weight, then follow just one in color.","color":"#fd5d24","alt":"A clicked window branches into many faint outcomes with a single orange path leading to a check mark.","scene":"One enormous black computer pointer making a single, careful click on a white experimental app window. From the clicked control split a fan of potential software states, finely detailed black-and-bone miniature windows forming two opposing constellations of 5 each like branching sequences of live contact-sheet frames. ONE branch continues as a single solid safety-orange line to the right that connects to the chosen confirmation window with a crisp dark checkmark on it. All the other branches fade into cool pale halftone. Give it the powerful visual logic of a Japanese science poster. The image should convey that a machine explores alternate versions of a piece of software without touching the original. Bone beige paper background, carbon black & hot vermilion orange. Full bleed. Absolutely no actual text, just geometric UI hints and one checkmark. No hands."},{"id":"eyeline","name":"Eyeline","title":"Connect the gaze","how":"The pupil and the lips stay in frame. Thin sightlines carry the eye to two snippets of code, where yellow arrows explain the edit.","take":"Use a tightly cropped human detail to point toward the action.","color":"#1745ca","alt":"A blue close-up of a programmer's eye and mouth faces two code blocks linked by yellow arrows.","scene":"The concept is completely silent hands-free computing. A very close crop of a real adult programmer's intent eye across the left half and their lips softly mouthing a word at the lower left. Human, absorbed, realistic fine facial detail. The person is shown in three quarter profile looking right, in beautifully printed black and indigo duotone photography. Two elegant thin dotted sightlines run from that ONE eye to two flat ivory cut-paper text fragments, stacked on the bright ultramarine blue right half. The two pieces of text are indicated by abstract typesetter's rules, not readable text. A bold yellow pair of curved exchange arrows shows these two snippets trading places by gaze alone. Tiny outlined crossed-out microphone symbol in a corner. Inspired by 1960s Swiss communication design. No crop of the pupil, no futuristic headset, no other face or repeated human features, no words at all."},{"id":"patchbay","name":"Third Ear","title":"Keep the joins visible","how":"Three phones contribute three colors to one sound wave. You can still see which fragment came from which source.","take":"Show several parts becoming one object. Let the seams tell you how it was made.","color":"#088c7c","alt":"Three phones feed differently colored pieces of a waveform beneath a speaker.","scene":"A film sound editor salvages a single sentence using audio from three different phones. A performer at a microphone in the upper center, a grainy concert-documentary close-up of an adult woman giving a speech, no singing, no instrument. Three distinct cutout smartphones rise from the bottom in shallow fan arrangement, each phone shows a broken segment of audio waveform on its screen. Three flat ribbons of colored recorded waveform fragments emerge and assemble into one continuous soundwave running horizontally across the middle in teal, orange, and mustard blocks. The fragments visibly interlock, documentary collage on lush petrol-teal screenprinted paper. Focus on the very graphic IDEA of a sentence reassembled from multiple damaged sources. No headphones. No text or labels."},{"id":"undertone","name":"Undertone","title":"Follow the cause","how":"The red vibration is what you notice first. Thin cream lines lead back to the other fan, where the vibration started.","take":"Separate cause from effect. Connect them with one deliberate graphic mark.","color":"#ff643d","alt":"Two blue cooling fans sit beside a scarlet panel. Fine lines connect the left fan to the panel.","scene":"Close-up of two enclosed industrial cooling fans mounted side by side on a shared metal bench inside a workshop. Its thin, perforated side panel is vibrating heavily and shows offset ghosted contours in repeated vivid red-orange. A few exquisite thin cream wave contours visibly travel from the OTHER, much quieter fan hub to the noisy panel. A single small drafting-style target circle on that hub identifies the hidden source. Seen through the lens of an optical vibration instrument. Straight-on, eye-level photographic halftone, rough ink, overwhelmingly deep navy and faded cornflower blue with vermilion vibration contours. A large-scale iconic graphic crop with the fan units highly readable, no fantasy. No text, no words. No people or extraneous tools."},{"id":"unwind","name":"Unwind","title":"Remove a single layer","how":"Steel tweezers lift one red line out of a stack of documents. Everything else stays in place. That is the whole promise of selective undo.","take":"Decide what should remain untouched. Choose a tool that makes the exception precise.","color":"#d9362b","alt":"Tweezers draw a red line from a row of printed pages and leave the other marks intact.","scene":"An enormous chronological strip of interleaved proof pages, charts, handwritten review marks and a spreadsheet tumbles diagonally from upper left to lower right. At center a precise photoreal steel tweezer tip lifts a single transparent red acetate sliver containing a red chart line from that woven stack of printed information. As it lifts, ONLY the corresponding red graph lines pull away from the other documents like a continuous piece of red thread. The rest of the content on each page remains intact. Crisp off-white paper, black ink, and scarlet. Elegant editorial collage conveying a precise surgical undo of one decision across an entire project. Sparse shadows, high contrast. No legible text anywhere, no hands or medical imagery, no gore, no torn mess."},{"id":"faultline","name":"Faultline","title":"Frame the turning point","how":"Two curves cross once. The lens singles out that crossing and makes the ink dots large enough to see.","take":"Name the one exact place where the story changes. Let the crop or an optical device isolate it.","color":"#782b9a","alt":"Through a magnifier on two printed papers, a purple and an orange curve cross once.","scene":"An overhead science illustration of two competing published research papers. One printed in rich deep violet ink, the other in rich orange, laid close side by side and slightly tilted. Each has an abstract scholarly page layout with one elegant simple graph and thin grey horizontal rules in lieu of text. The two graphs extend off the edges of the papers as large clean smooth curving lines (violet and orange), CROSSING exactly once in the center of an oversized, crystal-clear magnifying lens, making the tipping point extremely clear. The lens really magnifies the half-tone dot texture of the page. This is about finding the precise condition where the result of a scientific experiment reverses. Tight iconic crop. Warm ivory paper background with subtle paper grit. No real words, no legible glyphs, no formulae, no hands."},{"id":"needle-drop","name":"Needle Drop","title":"Make one line do two jobs","how":"A groove becomes a waveform just where the needle touches the record. That contact point is the entire story.","take":"Find a shape shared by two things. Draw one continuous path through both.","color":"#e84b27","alt":"A black vinyl record, a silver stylus and a single red line that becomes a sound wave.","scene":"The instant a record groove becomes sound. Extreme macro photograph of a real record player seen almost straight from above. A gigantic carbon-black vinyl disc sweeps into the frame from the left, its center hole and label far outside the crop. Beautifully engraved concentric hairlines. A sharply cut silver tonearm enters diagonally from the upper right. The tiny diamond stylus touches one single vermilion groove at the exact center of the picture. Here is the entire idea: that SAME red groove peels away from the vinyl at the needle tip and becomes one bold, continuous vermilion sound wave crossing the open warm ivory paper on the right. Give the wave a strong rhythmic silhouette, a few large uneven pulses tapering to a fine line. No break between groove and sound. Silver, carbon black and bone with hot red-orange reserved exclusively for the groove and its waveform. Coarse black print dots on the chrome highlights, an almost tactile black record, a little dry ink at the edge of the red. No hand, no speaker, no musical notes, no equalizer bars, no labels, no words or logo."}]}</script>
+<script>
+'use strict';
+const $=q=>document.querySelector(q),all=q=>Array.from(document.querySelectorAll(q));
+const {plates,base,edit}=JSON.parse($('#library').textContent);
+let current=0,mode='full',original=false,fileUrl;
+const pad=i=>String(i).padStart(2,'0');
+const path=key=>'plates/'+key+'.png';
+const studio=$('#studio'),zoom=$('#lightbox');
+function draw(index){
+ current=(index+plates.length)%plates.length;
+ const p=plates[current],special=p.id==='needle-drop',useEdit=special&&!!edit;
+ if(!useEdit&&mode==='edit')mode='full';
+ $('#number').textContent=pad(current+1)+' / '+pad(plates.length);
+ $('#name').textContent=p.name;
+ $('#set').textContent=special?'New study / Needle Drop':'Frontier / Original series';
+ $('#technique').textContent=p.title;
+ $('#why').textContent=p.how;
+ $('#take').textContent=p.take;
+ $('.swatch').style.background=p.color;
+ $('#mainImage').alt=p.alt;
+ const key=useEdit&&original?'needle-drop-first':p.id;
+ $('#mainImage').src=path(key);
+ $('#imageFile').href=path(key);
+
+ $('#versions').hidden=!useEdit;
+ $('#toggle').textContent=original?'View corrected print':'View first pass';
+ $('#which').textContent=original?'First pass. The ink crosses the grooves.':'Correction. The ink follows one groove.';
+ $('[data-mode="edit"]').hidden=!useEdit;
+ all('.thumb').forEach((el,i)=>el.setAttribute('aria-pressed',i===current));
+ $('#borrow').textContent='Use the '+p.name+' scene';
+ setMode(mode);
+}
+function expand(yes){
+ $('#copytext').classList.toggle('expanded',yes);
+ $('#expand').setAttribute('aria-expanded',yes);
+ $('#expand').setAttribute('aria-label',yes?'Collapse prompt':'Expand prompt');
+ $('#expand').title=yes?'Collapse prompt':'Expand prompt';
+}
+$('#expand').onclick=()=>expand(!$('#copytext').classList.contains('expanded'));
+function setMode(key){
+ const p=plates[current];mode=key;
+ all('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+ const values={full:base+' '+p.scene,base,scene:p.scene,edit};
+ expand(false);
+ $('#copytext').textContent=values[key];$('#copytext').scrollTop=0;
+ if(fileUrl) URL.revokeObjectURL(fileUrl);
+ fileUrl=URL.createObjectURL(new Blob([values[key]],{type:'text/plain;charset=utf-8'}));
+ $('#textFile').href=fileUrl;$('#textFile').download=p.id+'-'+key+'.txt';
+ $('#copy span').textContent={full:'Copy full prompt',base:'Copy opening',scene:'Copy scene',edit:'Copy edit'}[key];
+ $('#message').textContent=p.id==='needle-drop'&&edit?(mode==='edit'?'Use the first pass as the input image for this correction.':mode==='full'?'This is the first-pass prompt. The Edit tab contains the correction.':''):'';
+}
+plates.forEach((p,i)=>{
+ let b=document.createElement('button');b.className='thumb';b.setAttribute('aria-label',p.name);b.title=p.name;b.onclick=()=>{original=false;draw(i)};
+ let img=document.createElement('img');img.alt='';img.src=path(p.id);b.appendChild(img);$('#thumbs').appendChild(b)
+});
+$('#prev').onclick=()=>{original=false;draw(current-1)};
+$('#next').onclick=()=>{original=false;draw(current+1)};
+$('#toggle').onclick=()=>{original=!original;draw(current)};
+all('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||studio.open||zoom.open||e.defaultPrevented)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();original=false;draw(current+(e.key==='ArrowLeft'?-1:1))}
+});
+function assemble(){
+ const s=$('#mine').value.trim(),head=$('#lead').value.trim();
+ const txt=[head,s].filter(Boolean).join(' ');
+ $('#length').textContent=s?txt.length.toLocaleString('en')+' characters':'Add a scene';
+ $('#copyDraft').disabled=!s;
+ return txt
+}
+async function copyText(value,report,container){
+ let ok=false;
+ try{await navigator.clipboard.writeText(value);ok=true}catch{}
+ if(!ok){
+  const temp=document.createElement('textarea');temp.value=value;temp.style.cssText='position:fixed;left:0;bottom:0;width:1px;min-height:1px;opacity:.01';
+  container.append(temp);temp.select();try{ok=document.execCommand('copy')}catch{}
+  temp.remove()
+ }
+ const node=$(report);node.textContent=ok?'Copied to clipboard.':'Clipboard unavailable. Select the text below to copy it.';
+ if(!ok){const box=document.createElement('textarea');box.readOnly=true;box.value=value;node.append(box);box.select()}
+}
+$('#copyCmd').onclick=()=>copyText($('#command').textContent,'#cmdStatus',document.body);
+$('#copy').onclick=()=>copyText($('#copytext').textContent,'#message',document.body);
+$('#copyDraft').onclick=()=>copyText(assemble(),'#studioMsg',studio);
+$('#art').onclick=()=>{$('#large').src=$('#mainImage').src;$('#large').alt=$('#mainImage').alt;zoom.showModal()};
+$('#large').onclick=()=>zoom.close();
+all('.closer').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+for(const dia of [studio,zoom])dia.addEventListener('click',e=>{if(e.target===dia){const r=dia.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dia.close()}});
+$('#open').onclick=()=>{studio.showModal();$('#mine').focus();assemble()};
+$('#lead').value=base;
+$('#revert').onclick=()=>{$('#lead').value=base;update()};
+const hint=$('#studioMsg').textContent;
+function update(){assemble();$('#studioMsg').textContent=hint}
+$('#borrow').onclick=()=>{
+ let input=$('#mine'),text=plates[current].scene;if(input.value.trim()&&input.value.trim()!==text){input.focus();input.setRangeText(text,input.selectionStart,input.selectionEnd,'select')}else{input.value=text;input.focus();input.select()}
+ update()
+};
+$('#mine').oninput=$('#lead').oninput=update;
+draw(Math.max(0,plates.findIndex(p=>p.id===location.hash.slice(1))));
+</script></body></html>
