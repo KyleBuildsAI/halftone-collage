@@ -2,11 +2,24 @@
 
 A Codex skill for making editorial prints and short films with cutout photography, halftone dots and vivid spot inks.
 
+## Two Short Calls
+
+Pip is the slowest penguin on the island. Whenever he falls behind, his friend Bristle waits and calls twice. Then a wave sweeps Bristle off the rocks.
+
+https://github.com/user-attachments/assets/118a45ae-a1b3-403b-b8d8-f6516c85478b
+
+**[Download the original](https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.1.0/two-short-calls-1080p.mp4)** (1080p, 60 fps, 1.57 GB) &nbsp; / &nbsp; [Explore all 25 prints](https://kylebuildsai.github.io/halftone-collage/#gallery) &nbsp; / &nbsp; [Get the skill](https://kylebuildsai.github.io/halftone-collage/#install)
+
+<details>
+<summary>Watch The sound of morning (1:15)</summary>
+
 https://github.com/user-attachments/assets/ff356f20-50a1-4f7e-84bb-c62aaa90cca6
 
-**[Watch The sound of morning in 1080p](https://kylebuildsai.github.io/halftone-collage/#film)** (1:15) &nbsp; / &nbsp; [Original cut](https://kylebuildsai.github.io/halftone-collage/?cut=original#film) (0:30) &nbsp; / &nbsp; [Explore all 25 prints](https://kylebuildsai.github.io/halftone-collage/#gallery) &nbsp; / &nbsp; [Get the skill](https://kylebuildsai.github.io/halftone-collage/#install)
-
 A kettle crows. A courier rides on cymbals. The first train runs along a guitar neck. In the [gallery player](https://kylebuildsai.github.io/halftone-collage/#film), open the print named beside the film to pause it and see how that image was made.
+
+**[Watch The sound of morning in 1080p](https://kylebuildsai.github.io/halftone-collage/#film)** (1:15) &nbsp; / &nbsp; [Original cut](https://kylebuildsai.github.io/halftone-collage/?cut=original#film) (0:30)
+
+</details>
 
 <details>
 <summary>Watch the original 30-second cut here</summary>
