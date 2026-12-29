@@ -2,3 +2,5 @@
 *.png binary
 *.webp binary
 skills/** -text
+*.jpg binary
+*.mp4 binary

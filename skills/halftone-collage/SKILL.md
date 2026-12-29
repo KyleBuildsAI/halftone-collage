@@ -1,11 +1,29 @@
 ---
 name: halftone-collage
-description: "Create or prompt for Frontier-style editorial illustrations, covers and coordinated series using cutout halftone photography, rough printed paper, vivid spot inks and one clear visual metaphor. Use for requests for this print-collage look or the Frontier project artwork. A general request for an image or a UI design is insufficient."
+description: "Create or prompt for Frontier-style halftone editorial prints, covers, series and short films with cutout photography, fibrous paper and vivid spot inks. Use for this print-collage look, including motion sequences linked by one visual motif. A general image, UI or video request is insufficient."
 ---
 
 # Halftone Collage
 
 Make an idea legible in a single still, even as a thumbnail. The original Frontier illustrations used a common print brief followed by a different scene in each image. They were generated separately from text.
+
+## Choose a format
+
+When someone asks what to make or invokes this skill without a subject, suggest one specific print and one short film. Give a concrete action, a surprising substitution and a ready-to-use request. Tailor both to their subject if supplied. For a clear request, go straight to that format. Suggestions alone do not start generation.
+
+**One image**
+
+```text
+$halftone-collage Make a landscape print of a whistling kettle. Let the steam form a crowing rooster. Use ultramarine paper and one red comb.
+```
+
+**A finished video**
+
+```text
+$halftone-collage Make a 20-second 1080p film about the first train of the day. Match the curve of a clock, a coffee cup and a tunnel. Hold each full print for four seconds. Return to the clock for the title "First Train". Use an original instrumental score.
+```
+
+For a video or animation, use the print method below to design each shot. Read [Making a film](references/film.md) to plan the match cuts, motion, sound and export. For a storyboard or prompt request, stop at that deliverable.
 
 ## Find the picture
 

@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f7f1">
-  <title>Halftone Collage | 20 prints and their prompts</title>
-  <meta name="description" content="A gallery of 20 editorial illustrations made with one Codex skill. Inspect the original images, copy the prompts, or write your own scene.">
+  <title>Halftone Collage | 25 prints and their prompts</title>
+  <meta name="description" content="Watch The sound of morning, then explore 25 halftone illustrations, their exact prompts and the Codex skill behind them.">
   <link rel="canonical" href="https://kylebuildsai.github.io/halftone-collage/">
   <meta property="og:title" content="Halftone Collage">
-  <meta property="og:description" content="One Codex skill, 20 editorial prints. Open any illustration to see its exact prompt.">
+  <meta property="og:description" content="One Codex skill, 25 editorial prints. Open any illustration to see its exact prompt.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kylebuildsai.github.io/halftone-collage/">
-  <meta property="og:image" content="https://kylebuildsai.github.io/halftone-collage/prints/headwind.png">
-  <meta property="og:image:alt" content="Air flows over a cyclist's bright red helmet.">
+  <meta property="og:image" content="https://kylebuildsai.github.io/halftone-collage/film/morning.jpg">
+  <meta property="og:image:alt" content="Steam forms a white rooster over a kettle on ultramarine paper.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery.css">
-  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="gallery.css?v=11">
+  <script src="gallery.js?v=11" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols" width="0" height="0">
@@ -37,15 +37,39 @@
     <div class="identity"><img alt="" width="86" height="60" src="mark.svg"><h1>Halftone <em>Collage</em></h1></div>
     <nav aria-label="Project">
       <a class="repo" href="https://github.com/KyleBuildsAI/halftone-collage">GitHub <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></a>
-      <a class="primary install" href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.0.0/halftone-collage.zip">Get the skill <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg></a>
+      <a class="primary install" href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.1.0/halftone-collage.zip">Get the skill <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg></a>
     </nav>
-    <p class="intro">20 editorial prints made with one Codex skill. <span>Open a print to see its prompt.</span></p>
+    <p class="intro">25 editorial prints and two films made with one Codex skill. <span>Open any print for its prompt.</span></p>
   </header>
+
+  <section id="film" class="screening page" aria-labelledby="film-name">
+    <div class="stage">
+      <video id="movie" controls playsinline preload="none" width="1920" height="1080" poster="film/morning.jpg" aria-label="The sound of morning, 75 seconds" aria-describedby="film-description">
+        <source src="film/morning.mp4" type="video/mp4">
+        <track label="English" kind="captions" srclang="en" src="film/morning.vtt">
+        <a href="film/morning.mp4">Play the 1080p film</a>
+      </video>
+      <button type="button" class="play" aria-label="Play The sound of morning" hidden><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 3v18l16-9Z" fill="currentColor"/></svg></button>
+    </div>
+    <div class="film-notes">
+      <div class="film-heading">
+        <p class="small time"><span>Film</span> <span id="length">01:15</span> <span>1080p</span></p>
+        <h2 id="film-name">The sound<br> <em>of morning</em></h2>
+      </div>
+      <p id="film-description">A kettle crows. A courier rides on cymbals. Eleven prints trace the sounds of a city waking up.</p>
+      <div class="interactive film-tools">
+        <a id="show-print" href="#reveille" aria-haspopup="dialog"><span>On screen</span> <strong>Reveille</strong> <svg class="symbol" width="16" height="16" aria-hidden="true"><use href="#i-out"></use></svg></a>
+        <button id="cut" type="button"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M5 3v18l16-9Z" fill="currentColor"/></svg><span>Play the original cut</span> <span class="small">00:30</span></button>
+      </div>
+      <p class="play-error" hidden role="status">Playback interrupted. <a href="film/morning.mp4">Open the film in your browser</a>.</p>
+      <noscript><a href="film/original.mp4">Play the original 30-second cut</a></noscript>
+    </div>
+  </section>
 
   <main class="page" id="gallery">
     <div class="toolbar interactive">
       <div role="group" aria-label="Filter prints by subject" class="filters">
-        <button data-theme="All" aria-pressed="true">All <sup>20</sup></button>
+        <button data-theme="All" aria-pressed="true">All <sup>25</sup></button>
         <button data-theme="Motion" aria-pressed="false">Motion</button>
         <button data-theme="Sound" aria-pressed="false">Sound</button>
         <button data-theme="Fieldwork" aria-pressed="false">Fieldwork</button>
@@ -61,7 +85,10 @@
     <section class="prints" aria-label="Illustrations">
       <article data-id="headwind" data-theme="Motion">
         <a class="art" href="prints/headwind.png">
-          <img alt="Ivory air currents bend over a sprinter's scarlet cycling helmet against a blue field." src="thumbs/headwind.webp" width="810" height="540" fetchpriority="high" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/headwind.webp">
+            <img alt="Ivory air currents bend over a sprinter's scarlet cycling helmet against a blue field." src="preview/headwind.jpg" width="810" height="540" decoding="async">
+          </picture>
           <span class="label"><span class="number">01</span><strong>Headwind</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/headwind.txt">Read the prompt</a>
@@ -70,7 +97,10 @@
       </article>
       <article data-id="birdsong" data-theme="Sound">
         <a class="art" href="prints/birdsong.png">
-          <img alt="Magnetic tape unwinds from a black cassette into a flock of swifts on yellow paper." src="thumbs/birdsong.webp" width="810" height="540" fetchpriority="high" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/birdsong.webp">
+            <img alt="Magnetic tape unwinds from a black cassette into a flock of swifts on yellow paper." src="preview/birdsong.jpg" width="810" height="540" decoding="async">
+          </picture>
           <span class="label"><span class="number">02</span><strong>Birdsong</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/birdsong.txt">Read the prompt</a>
@@ -79,7 +109,10 @@
       </article>
       <article data-id="weather-eye" data-theme="Fieldwork">
         <a class="art" href="prints/weather-eye.png">
-          <img alt="A black and white hurricane spirals inside an eye surrounded by coral and black dots." src="thumbs/weather-eye.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/weather-eye.webp">
+            <img alt="A black and white hurricane spirals inside an eye surrounded by coral and black dots." src="preview/weather-eye.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">03</span><strong>Weather Eye</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/weather-eye.txt">Read the prompt</a>
@@ -88,7 +121,10 @@
       </article>
       <article data-id="after-hours" data-theme="Cities">
         <a class="art" href="prints/after-hours.png">
-          <img alt="A woman rides in a yellow sunlit window between two dark blue city skylines." src="thumbs/after-hours.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/after-hours.webp">
+            <img alt="A woman rides in a yellow sunlit window between two dark blue city skylines." src="preview/after-hours.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">04</span><strong>After Hours</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/after-hours.txt">Read the prompt</a>
@@ -97,7 +133,10 @@
       </article>
       <article data-id="cloud-service" data-theme="Everyday">
         <a class="art" href="prints/cloud-service.png">
-          <img alt="One gray cloud rains directly into a tiny orange cup against a lavender sky." src="thumbs/cloud-service.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/cloud-service.webp">
+            <img alt="One gray cloud rains directly into a tiny orange cup against a lavender sky." src="preview/cloud-service.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">05</span><strong>Local Weather</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/cloud-service.txt">Read the prompt</a>
@@ -106,7 +145,10 @@
       </article>
       <article data-id="night-map" data-theme="Fieldwork">
         <a class="art" href="prints/night-map.png">
-          <img alt="Gold streets and a dark river trace the right wing of a pale green luna moth." src="thumbs/night-map.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/night-map.webp">
+            <img alt="Gold streets and a dark river trace the right wing of a pale green luna moth." src="preview/night-map.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">06</span><strong>Night Map</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/night-map.txt">Read the prompt</a>
@@ -115,7 +157,10 @@
       </article>
       <article data-id="pas-de-deux" data-theme="Motion">
         <a class="art" href="prints/pas-de-deux.png">
-          <img alt="The black shadow of a swan meets a ballerina's pointe shoe on a red stage." src="thumbs/pas-de-deux.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/pas-de-deux.webp">
+            <img alt="The black shadow of a swan meets a ballerina's pointe shoe on a red stage." src="preview/pas-de-deux.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">07</span><strong>Pas de Deux</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/pas-de-deux.txt">Read the prompt</a>
@@ -124,7 +169,10 @@
       </article>
       <article data-id="slow-mail" data-theme="Everyday">
         <a class="art" href="prints/slow-mail.png">
-          <img alt="A snail carries a sealed airmail envelope instead of a shell." src="thumbs/slow-mail.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/slow-mail.webp">
+            <img alt="A snail carries a sealed airmail envelope instead of a shell." src="preview/slow-mail.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">08</span><strong>Slow Mail</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/slow-mail.txt">Read the prompt</a>
@@ -133,7 +181,10 @@
       </article>
       <article data-id="stitch" data-theme="Cities">
         <a class="art" href="prints/stitch.png">
-          <img alt="Red thread bridges two torn sides of a printed map across a blue river." src="thumbs/stitch.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/stitch.webp">
+            <img alt="Red thread bridges two torn sides of a printed map across a blue river." src="preview/stitch.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">09</span><strong>A Stitch Across Town</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/stitch.txt">Read the prompt</a>
@@ -142,7 +193,10 @@
       </article>
       <article data-id="bassline" data-theme="Sound">
         <a class="art" href="prints/bassline.png">
-          <img alt="A drumstick strikes a snare and orange dust rises into a high mountain range." src="thumbs/bassline.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/bassline.webp">
+            <img alt="A drumstick strikes a snare and orange dust rises into a high mountain range." src="preview/bassline.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">10</span><strong>Bassline</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/bassline.txt">Read the prompt</a>
@@ -151,7 +205,10 @@
       </article>
       <article data-id="fireline" data-theme="Fieldwork">
         <a class="art" href="prints/fireline.png">
-          <img alt="Flame separates living pines from the charred forest on the shaft of a match." src="thumbs/fireline.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/fireline.webp">
+            <img alt="Flame separates living pines from the charred forest on the shaft of a match." src="preview/fireline.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">11</span><strong>Fireline</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/fireline.txt">Read the prompt</a>
@@ -160,7 +217,10 @@
       </article>
       <article data-id="open-water" data-theme="Motion">
         <a class="art" href="prints/open-water.png">
-          <img alt="A red boat parts a silver zipper along its white wake in the blue sea." src="thumbs/open-water.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/open-water.webp">
+            <img alt="A red boat parts a silver zipper along its white wake in the blue sea." src="preview/open-water.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">12</span><strong>Open Water</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/open-water.txt">Read the prompt</a>
@@ -169,7 +229,10 @@
       </article>
       <article data-id="canopy" data-theme="Cities">
         <a class="art" href="prints/canopy.png">
-          <img alt="Green foliage spills from a single window in a gray apartment block." src="thumbs/canopy.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/canopy.webp">
+            <img alt="Green foliage spills from a single window in a gray apartment block." src="preview/canopy.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">13</span><strong>Canopy</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/canopy.txt">Read the prompt</a>
@@ -178,7 +241,10 @@
       </article>
       <article data-id="bloom" data-theme="Sound">
         <a class="art" href="prints/bloom.png">
-          <img alt="The brass bell of a gramophone opens into a red poppy against blue paper." src="thumbs/bloom.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/bloom.webp">
+            <img alt="The brass bell of a gramophone opens into a red poppy against blue paper." src="preview/bloom.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">14</span><strong>In Bloom</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/bloom.txt">Read the prompt</a>
@@ -187,7 +253,10 @@
       </article>
       <article data-id="running-time" data-theme="Everyday">
         <a class="art" href="prints/running-time.png">
-          <img alt="The tick marks on a silver watch float off as dandelion seeds against green." src="thumbs/running-time.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/running-time.webp">
+            <img alt="The tick marks on a silver watch float off as dandelion seeds against green." src="preview/running-time.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">15</span><strong>Running Time</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/running-time.txt">Read the prompt</a>
@@ -196,7 +265,10 @@
       </article>
       <article data-id="daybreak" data-theme="Everyday">
         <a class="art" href="prints/daybreak.png">
-          <img alt="A blood orange sets over a teal sea with a trail of orange reflections." src="thumbs/daybreak.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/daybreak.webp">
+            <img alt="A blood orange sets over a teal sea with a trail of orange reflections." src="preview/daybreak.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">16</span><strong>Daybreak</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/daybreak.txt">Read the prompt</a>
@@ -205,7 +277,10 @@
       </article>
       <article data-id="sounding" data-theme="Sound">
         <a class="art" href="prints/sounding.png">
-          <img alt="Thin arcs of sound reach from a tiny red diver to a huge blue whale's face." src="thumbs/sounding.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/sounding.webp">
+            <img alt="Thin arcs of sound reach from a tiny red diver to a huge blue whale's face." src="preview/sounding.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">17</span><strong>Sounding</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/sounding.txt">Read the prompt</a>
@@ -214,7 +289,10 @@
       </article>
       <article data-id="whorl" data-theme="Fieldwork">
         <a class="art" href="prints/whorl.png">
-          <img alt="The grain of a tree trunk loops into the ridges of a thumbprint." src="thumbs/whorl.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/whorl.webp">
+            <img alt="The grain of a tree trunk loops into the ridges of a thumbprint." src="preview/whorl.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">18</span><strong>Whorl</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/whorl.txt">Read the prompt</a>
@@ -223,7 +301,10 @@
       </article>
       <article data-id="night-shift" data-theme="Cities">
         <a class="art" href="prints/night-shift.png">
-          <img alt="A pedestrian in a red coat crosses a street striped like a piano keyboard." src="thumbs/night-shift.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/night-shift.webp">
+            <img alt="A pedestrian in a red coat crosses a street striped like a piano keyboard." src="preview/night-shift.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">19</span><strong>Night Shift</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/night-shift.txt">Read the prompt</a>
@@ -232,18 +313,81 @@
       </article>
       <article data-id="switchback" data-theme="Motion">
         <a class="art" href="prints/switchback.png">
-          <img alt="A skier leaves an angular trail of white powder across a violet mountain." src="thumbs/switchback.webp" width="810" height="540" loading="lazy" decoding="async">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/switchback.webp">
+            <img alt="A skier leaves an angular trail of white powder across a violet mountain." src="preview/switchback.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
           <span class="label"><span class="number">20</span><strong>Switchback</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
         </a>
         <a class="plain-prompt" href="prompts/switchback.txt">Read the prompt</a>
         <p hidden>One skier carves a lightning bolt into the snow.</p>
         <template class="scene">The speed of a lightning strike on a mountain. Directly overhead, a high aerial photograph looking straight down a vast diagonal alpine snowfield. Its entire shadow side is flooded with saturated electric violet-blue ink with subtle photographic snow grain and faint ridges. A very small lone downhill skier in a safety yellow jacket, black pants and two parallel black skis near lower right is kicking up a dramatic burst of powder on the last turn. ONE broad white ribbon of freshly carved snow runs from the upper left edge to the exact backs of their skis in a crisp, exaggerated zigzag, two abrupt hairpin turns so the physical track itself has the unmistakable tapering silhouette of a lightning bolt. Full ivory ink on the inside edge and a beautiful granular white spray drifting off the outside of each bend. The trail stops at the skier. Vast and fierce like a Swiss winter sports poster, great geometry and one tiny human. No horizon, sky, pines, lifts, ski gates, storm clouds, actual electricity, lettering or sponsors.</template>
       </article>
+      <article data-id="reveille" data-theme="Everyday">
+        <a class="art" href="prints/reveille.png">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/reveille.webp">
+            <img alt="A kettle sends up a white rooster of steam with a red comb on ultramarine paper." src="preview/reveille.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
+          <span class="label"><span class="number">21</span><strong>Reveille</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/reveille.txt">Read the prompt</a>
+        <p hidden>The morning whistle comes with a comb.</p>
+        <template class="scene">A kettle whistling at daybreak. Against a field of rich ultramarine blue a single well-used nickel whistling kettle sits low on the LEFT, cropped boldly through its round belly at the bottom edge. Black arch handle, engraved silver highlights, its short open spout angles up towards the center. From that exact lip one narrow stream of white steam expands up and to the right into the clean profile of a huge crowing rooster's HEAD AND NECK made entirely of warm white steam. It throws its open beak up to the right. A cut-paper scarlet comb is the only red. Steam wisps make the back edges of the feathers, strong white silhouette reads instantly. One tiny black eye. Let the curled plume be the neck. The steam must visibly join the spout. No solid bird, body, lettering, stove, separate clouds or kitchen. Keep the crest just inside the top edge and the spout near the center of the wide picture. Big graphic shapes and expressive photographic metal grain. The white plume is stippled in bold screenprint dots, the upper sky has 12 percent blue breathing room above the comb. The red crest floats within the sheet.</template>
+      </article>
+      <article data-id="first-press" data-theme="Sound">
+        <a class="art" href="prints/first-press.png">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/first-press.webp">
+            <img alt="Coffee from a moka pot pours into the grooves of a black record with a bright red label." src="preview/first-press.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
+          <span class="label"><span class="number">22</span><strong>First Press</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/first-press.txt">Read the prompt</a>
+        <p hidden>Three drops land just outside the first groove.</p>
+        <template class="scene">The first coffee makes the record spin. Perfectly overhead still life. A giant black grooved vinyl LP lies on warm butter-yellow paper, its full circle centered just right of center, label a vivid red-orange disk with a tiny ivory spindle hole, completely blank. From the upper LEFT corner a highly photographic faceted aluminum stovetop moka pot, turned sideways and abruptly cropped, pours a SINGLE unbroken fine arc of nearly black espresso from its pointed pouring lip DOWN and RIGHT onto the upper left perimeter of the record. Show the instant when liquid meets disk: three little satellite splashes and rich umber ripples that become exactly concentric vinyl grooves. The coffee is the record. Thick and liquid at the point of impact, perfectly circular by the bottom. Raking pale screen-printed highlights in the grooves. Exquisitely simple dynamic still life. No extra cup, text, turntable or tonearm. Keep the whole red label in frame and make the stream very readable against pale yellow paper. It is physically printed and matte. Landscape sheet, 1536 x 1024 pixels. Strong, visible coarse halftone throughout the silver and the shadows.</template>
+      </article>
+      <article data-id="cadence" data-theme="Motion">
+        <a class="art" href="prints/cadence.png">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/cadence.webp">
+            <img alt="A bicycle courier with a red scarf rides on a pair of brass cymbals." src="preview/cadence.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
+          <span class="label"><span class="number">23</span><strong>Cadence</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/cadence.txt">Read the prompt</a>
+        <p hidden>The courier takes the rhythm out into the street.</p>
+        <template class="scene">A bicycle keeps the beat. Strict side view of a single anonymous bicycle courier racing RIGHT. They lean very low in a racing crouch over the handlebars, in an inky black 1960s photographic halftone with a small rectangular black satchel and a windblown vermilion scarf. A clear diamond bicycle frame. Both wheels have been replaced by exactly two enormous flat golden brass CRASH CYMBALS, each a complete circular record of shimmering concentric grooves, a raised bell at each axle, black rubber tire around the very outside. Front and back cymbals both full circles, equal size, well separated, exactly centered on the hubs. Bright, pale mint turquoise paper background and a single grounding ink stroke underneath. Keep the rider and wheels all inside the frame with breathing room. Weight forward, beautiful anatomy. Hard horizontal light glints in the brass. No spokes, motion swooshes, notation, logos, drums, scenery or city. The satchel sits high on the rider’s back and is entirely clear of the wheels, all of the silhouette fits within the landscape print with at least a hand width of clear turquoise paper above the cap and below the tires. The two opposing cranks are at three and nine o’clock, one shoe on each pedal.</template>
+      </article>
+      <article data-id="early-line" data-theme="Cities">
+        <a class="art" href="prints/early-line.png">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/early-line.webp">
+            <img alt="A silver train rides a guitar neck above a black skyline on orange paper." src="preview/early-line.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
+          <span class="label"><span class="number">24</span><strong>The Early Line</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/early-line.txt">Read the prompt</a>
+        <p hidden>The first train plays its way across the city.</p>
+        <template class="scene">The sound of the first train across town. A long elevated passenger train rides the neck of an immense electric guitar through the city. Side elevation, bold flat near-black and cream photographic cutouts against a morning sky of hot vermilion-orange paper. A single rigid guitar fretboard with precisely six straight pale strings, frets and a few round fret markers comes from the left edge at mid height, rising just a little toward the right, ending in a clearly recognizable cream electric guitar headstock on the RIGHT with six metal tuning pegs. No guitar body. The commuter train with a line of black windows sits directly on top of that fretboard like a track, on its left half, nose facing right. Close the space completely between wheels and fretboard. Below it a distant black cut skyline with a single little water tower, a few black riveted viaduct uprights hold the fretboard up. The graphic horizon is low, sky uninterrupted, train large and bright silver. Strong wide silhouette. No overhead wires, words, badges, people, sheet music or detached rails. Keep the format exactly 3:2 landscape, 1536 by 1024. The signal-orange sky occupies the upper third, the guitar crosses the middle, the city fills the lower third. A close view, coarse visible inky screen dots.</template>
+      </article>
+      <article data-id="woodwind" data-theme="Fieldwork">
+        <a class="art" href="prints/woodwind.png">
+          <picture>
+            <source type="image/webp" media="(min-width: 701px)" srcset="thumbs/woodwind.webp">
+            <img alt="A red-crowned woodpecker punches a piano roll into a curl of pale birch bark." src="preview/woodwind.jpg" width="810" height="540" loading="lazy" decoding="async">
+          </picture>
+          <span class="label"><span class="number">25</span><strong>Woodwind</strong><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></span>
+        </a>
+        <a class="plain-prompt" href="prompts/woodwind.txt">Read the prompt</a>
+        <p hidden>The score peels off the trunk as the woodpecker plays.</p>
+        <template class="scene">A forest keeps time. A single wild great spotted woodpecker in extremely crisp black and warm ivory halftone side profile clings to a vertical strip of pale birch bark at the right of frame, looking LEFT. Its sharply pointed beak actually touches the bark in front of it. A scarlet patch on the back of its head. The broad birch trunk filling the center gradually PEELS forward toward the left into a very wide curling player piano roll of the same creamy paper, its surface perforated with small, immaculate dark oblong holes in staggered rows of varying lengths. One row of tiny freshly punched paper chips is caught midair as the bird pecks the holes. Large bird, beautiful bold curl, one precise contact point. The deep forest green field shows through each cut hole. Warm wood grain follows the curl. No notes, staff lines, letters, second bird, instrument, hands or woodland landscape. The dots should read as readily as those on a vintage newspaper illustration. Keep the paper curl and beak the clear focal points.</template>
+      </article>
     </section>
   </main>
   <footer class="page">
     <div><b>Halftone Collage</b> by <a href="https://github.com/KyleBuildsAI">KyleBuildsAI</a></div>
-    <a href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.0.0/halftone-gallery.zip" class="collection">Download all 20 prints &amp; prompts <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg></a>
+    <a href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.1.0/halftone-gallery.zip" class="collection">Download all 25 prints &amp; prompts <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg></a>
     <a href="#top">Back to top &uarr;</a>
   </footer>
 
@@ -282,7 +426,8 @@
         <textarea id="editor" rows="9" spellcheck="false"></textarea>
         <p class="hint" id="explain">Edit either part. Copy includes both.</p>
         <div class="prompt-actions">
-          <button class="primary" id="copy"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy full prompt</span></button>
+          <button class="primary" id="copy"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy image prompt</span></button>
+          <button type="button" id="animate"><svg class="symbol" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L20 12L6 21Z"/></svg> <span>Copy video prompt</span></button>
           <a id="txt" target="_blank" rel="noopener">Original .txt <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></a>
         </div>
       </section>
@@ -297,23 +442,28 @@
     </div>
     <section>
       <h2 id="setup-title">Get the skill</h2>
-      <p>Turn a short idea into a print like these. Paste this in Codex to install the skill from GitHub.</p>
+      <p>Turn a short idea into an editorial print or a film. Paste this in Codex to install the skill from GitHub.</p>
       <div class="snippet">
         <code id="install-command">$skill-installer Install https://github.com/KyleBuildsAI/halftone-collage/tree/main/skills/halftone-collage</code>
         <button data-copy="install-command" aria-label="Copy installation prompt"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy</span></button>
       </div>
-      <h3>Try it in Codex</h3>
+      <h3>Make a single print</h3>
       <div class="snippet">
-        <code id="sample">$halftone-collage Illustrate a field recording escaping from a cassette. Make the loose tape turn into a flock of swifts.</code>
+        <code id="sample">$halftone-collage Make a landscape print of a whistling kettle. Let the steam form a crowing rooster. Use ultramarine paper and one red comb.</code>
         <button data-copy="sample" aria-label="Copy example prompt"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy</span></button>
       </div>
-      <p class="hint">Image generation requires a compatible Codex setup. You can also ask for just the prompt.</p>
+      <h3>Make a short film</h3>
+      <div class="snippet">
+        <code id="film-sample">$halftone-collage Make a 20-second 1080p film about the first train of the day. Match the curve of a clock, a coffee cup and a tunnel. Hold each full print for four seconds. Return to the clock for the title &quot;First Train&quot;. Use an original instrumental score.</code>
+        <button data-copy="film-sample" aria-label="Copy film example"><svg class="symbol" width="20" height="20" aria-hidden="true"><use href="#i-copy"></use></svg> <span>Copy</span></button>
+      </div>
+      <p class="hint">Use these in Codex with image generation and, for video, a renderer such as FFmpeg. Add &quot;Prompt only&quot; to get the brief without rendering.</p>
       <details>
         <summary>Install from the ZIP</summary>
         <p>Extract the <code>halftone-collage</code> folder into <code>$HOME/.agents/skills/</code>. The file <code>SKILL.md</code> should sit directly inside that folder. Restart Codex if the skill does not appear. <a href="https://learn.chatgpt.com/docs/build-skills">Codex skill guide</a></p>
       </details>
       <div class="prompt-actions">
-        <a class="primary" href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.0.0/halftone-collage.zip"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg> Download skill ZIP</a>
+        <a class="primary" href="https://github.com/KyleBuildsAI/halftone-collage/releases/download/v1.1.0/halftone-collage.zip"><svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-download"></use></svg> Download skill ZIP</a>
         <a href="https://github.com/KyleBuildsAI/halftone-collage/tree/main/skills/halftone-collage">Read the skill <svg class="symbol " viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-out"></use></svg></a>
       </div>
     </section>
